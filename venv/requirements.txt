@@ -1,0 +1,9 @@
+docx
+matplotlib
+numpy
+pandas
+plotly
+pyPDF2
+python.docx
+streamlit
+wordcloud
